@@ -66,6 +66,9 @@
     "fd_564766": [
       "annonce",
       "rapport"
+    ],
+    "fd_564857": [
+      "annonce"
     ]
   },
   "evenements": {
@@ -138,6 +141,11 @@
       "id": "1574556733060292678",
       "debut": "2026-12-12T17:30:00+00:00",
       "nom": "⚽ Barça vs Málaga"
+    },
+    "fd_564793": {
+      "id": "1577071747726053417",
+      "debut": "2026-12-19T20:00:00+00:00",
+      "nom": "⚽ Barça vs Real Sociedad"
     }
   },
   "initialise": true
