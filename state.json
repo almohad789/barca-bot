@@ -72,7 +72,8 @@
       "rapport"
     ],
     "fd_564773": [
-      "annonce"
+      "annonce",
+      "rapport"
     ]
   },
   "evenements": {
@@ -150,6 +151,11 @@
       "id": "1577071747726053417",
       "debut": "2026-12-19T20:00:00+00:00",
       "nom": "⚽ Barça vs Real Sociedad"
+    },
+    "fd_564805": {
+      "id": "1578955997547073638",
+      "debut": "2027-01-02T20:00:00+00:00",
+      "nom": "⚽ Barça vs Espanyol"
     }
   },
   "initialise": true
